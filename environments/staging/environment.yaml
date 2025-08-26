@@ -7,7 +7,7 @@ app:
   # scenario. If the value is set to an empty string ("") the application
   # is not deployed.
   # KLP Buid ID
-  version: "085cf575-6e08-4a20-83a2-d8f821f3cc1e"
+  version: "0a962e10-1190-4005-9773-7a0114675fca"
   
   # Set the Maven coordinates of the Maven artifact to deploy for the 
   # "Deploy, and run" scenario.
